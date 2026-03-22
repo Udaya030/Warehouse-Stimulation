@@ -1,0 +1,20 @@
++---------------------------+------------------------------+
+| Ended At                 | 2025-12-08T23:47:45.709     |
+| Runtime (ms)             | 87440                       |
+| Runtime (HH:MM:SS)       | 00:01:27                    |
+| Speed                    | 2.00x                       |
+| Items Arrived            | 95                          |
+| Items Processed          | 18                          |
+| Throughput (/min)        | 12.351                      |
+| Avg Time (ms)            | 53116.889                   |
+| Avg Time (s)             | 53.12s                      |
+| Robot Util               | 75.4%                       |
+| Receiving Util           | 0.1%                        |
+| Sorting Util             | 16.4%                       |
+| Storage Util             | 0.0%                        |
+| Dispatch Util            | 48.0%                       |
+| Avg Receiving Queue      | 0.000                       |
+| Avg Sorting Queue        | 0.007                       |
+| Avg Storage Queue        | 3.379                       |
+| Avg Dispatch Queue       | 1.068                       |
++---------------------------+------------------------------+
